@@ -1,0 +1,11 @@
+{application, tropos_core,
+ [{description, "SS7/SIGTRAN signalling gateway core"},
+  {vsn, "0.7.3"},
+  {registered, [tropos_sup, tropos_router, tropos_gtt, tropos_metrics]},
+  {mod, {tropos_app, []}},
+  {applications, [kernel, stdlib, sasl, crypto, lager]},
+  {env, []},
+  {modules, []},
+  {licenses, ["Proprietary"]},
+  {links, []}
+ ]}.

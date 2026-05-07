@@ -1,0 +1,7 @@
+-name tropos@127.0.0.1
+-setcookie tropos_cookie
++K true
++A 64
++P 1048576
+-kernel inet_dist_listen_min 11000
+-kernel inet_dist_listen_max 11020
